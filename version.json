@@ -25,9 +25,9 @@
     "notes": ""
   },
   "의회용웹": {
-    "version": "1.0.1",
+    "version": "1.0.2",
     "page": "https://ttruepotato.github.io/의회용.html",
-    "notes": "표를 오른쪽 버튼으로 끌면 표 그대로 복사(한글·엑셀에 표로 붙음)"
+    "notes": "표 복사 시 원래 열 너비·줄 높이·정렬·글자 크기 유지"
   },
   "물품조회웹": {
     "version": "1.0.2",
