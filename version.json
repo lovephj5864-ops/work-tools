@@ -57,5 +57,10 @@
     "download": "https://github.com/TtruePotato/ttruepotato.github.io/releases/download/mulpoom-v1.0.1/mulpoom.exe",
     "page": "https://github.com/TtruePotato/ttruepotato.github.io/releases",
     "notes": "조달청 API 주소"
+  },
+  "교육결과증빙": {
+    "version": "1.0.0",
+    "page": "https://ttruepotato.github.io/교육결과증빙.html",
+    "notes": "엑셀 매크로(교육결과(증빙자료).xlsm) 웹판"
   }
 }
