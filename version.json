@@ -1,8 +1,8 @@
 {
   "증빙서표지": {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "page": "https://ttruepotato.github.io/증빙서표지.html",
-    "notes": ""
+    "notes": "옆표지 기관명 줄 나눔 개선"
   },
   "수당여비정산": {
     "version": "1.0.0",
