@@ -1,0 +1,61 @@
+{
+  "증빙서표지": {
+    "version": "1.0.0",
+    "page": "https://ttruepotato.github.io/증빙서표지.html",
+    "notes": ""
+  },
+  "수당여비정산": {
+    "version": "1.0.0",
+    "page": "https://ttruepotato.github.io/수당여비정산.html",
+    "notes": ""
+  },
+  "집행실적안내": {
+    "version": "1.0.0",
+    "page": "https://ttruepotato.github.io/집행실적안내.html",
+    "notes": ""
+  },
+  "세출각목증감비교": {
+    "version": "1.0.0",
+    "page": "https://ttruepotato.github.io/세출각목증감비교.html",
+    "notes": ""
+  },
+  "재택일지검증기웹": {
+    "version": "1.0.0",
+    "page": "https://ttruepotato.github.io/재택일지검증기.html",
+    "notes": ""
+  },
+  "의회용웹": {
+    "version": "1.0.0",
+    "page": "https://ttruepotato.github.io/의회용.html",
+    "notes": ""
+  },
+  "물품조회웹": {
+    "version": "1.0.2",
+    "page": "https://ttruepotato.github.io/물품조회.html",
+    "notes": "키를 API_KEY= 째로 붙여넣어도 인식, 연결 시험이 입력한 키로 시험"
+  },
+  "의회용": {
+    "version": "1.0.0",
+    "download": "https://github.com/TtruePotato/ttruepotato.github.io/releases/download/uihoe-v1.0.0/uihoe.exe",
+    "page": "https://github.com/TtruePotato/ttruepotato.github.io/releases",
+    "notes": ""
+  },
+  "예산편성재정렬도구": {
+    "version": "1.0.0",
+    "download": "https://github.com/TtruePotato/ttruepotato.github.io/releases/download/budget-reorder-v1.0.0/budget-reorder.exe",
+    "page": "https://github.com/TtruePotato/ttruepotato.github.io/releases",
+    "notes": ""
+  },
+  "재택일지검증기": {
+    "version": "1.0.1",
+    "download": "https://github.com/TtruePotato/ttruepotato.github.io/releases/download/jaetaek-checker-v1.0.1/jaetaek-checker.exe",
+    "page": "https://github.com/TtruePotato/ttruepotato.github.io/releases",
+    "notes": "hwpx를 스캔본으로 잘못보던 오류 수정"
+  },
+  "물품조회": {
+    "version": "1.0.1",
+    "download": "https://github.com/TtruePotato/ttruepotato.github.io/releases/download/mulpoom-v1.0.1/mulpoom.exe",
+    "page": "https://github.com/TtruePotato/ttruepotato.github.io/releases",
+    "notes": "조달청 API 주소"
+  }
+}
