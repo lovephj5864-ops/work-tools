@@ -59,8 +59,8 @@
     "notes": "조달청 API 주소"
   },
   "교육결과증빙": {
-    "version": "1.0.5",
+    "version": "1.0.6",
     "page": "https://ttruepotato.github.io/교육결과증빙.html",
-    "notes": "PDF만 넣으면 바로 명단 작성(엑셀 열기·새 명단 단추 없앰), 도구 사이트 카드 정리"
+    "notes": "이수증 넣기 칸: 누르면 파일 고르기, PDF·폴더 끌어다 놓기(하위 폴더 포함)"
   }
 }
