@@ -1,8 +1,8 @@
 {
   "증빙서표지": {
-    "version": "1.0.2",
+    "version": "1.0.3",
     "page": "https://ttruepotato.github.io/증빙서표지.html",
-    "notes": "지출증빙서에 지출목록(당월) 탭 추가"
+    "notes": "지출목록 칸 선을 실선으로, 설명서에 지출목록 안내 추가"
   },
   "수당여비정산": {
     "version": "1.0.0",
