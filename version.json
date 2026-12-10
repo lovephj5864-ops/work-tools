@@ -10,9 +10,9 @@
     "notes": ""
   },
   "집행실적안내": {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "page": "https://ttruepotato.github.io/집행실적안내.html",
-    "notes": ""
+    "notes": "마지막으로 넣은 102-B·102-C를 기억해 다음에 열면 바로 보임(새 숫자 필요할 때만 넣기)"
   },
   "세출각목증감비교": {
     "version": "1.0.0",
