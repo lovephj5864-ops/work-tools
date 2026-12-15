@@ -59,8 +59,8 @@
     "notes": "조달청 API 주소"
   },
   "교육결과증빙": {
-    "version": "1.0.6",
+    "version": "1.0.7",
     "page": "https://ttruepotato.github.io/교육결과증빙.html",
-    "notes": "이수증 넣기 칸: 누르면 파일 고르기, PDF·폴더 끌어다 놓기(하위 폴더 포함)"
+    "notes": "스캔본 PDF·이수증 사진(jpg·png)도 OCR로 읽어 명단 작성(목록에 OCR 표시), 설명서에 OCR 안내 추가"
   }
 }
