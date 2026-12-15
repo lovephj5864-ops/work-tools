@@ -62,5 +62,10 @@
     "version": "1.0.7",
     "page": "https://ttruepotato.github.io/교육결과증빙.html",
     "notes": "스캔본 PDF·이수증 사진(jpg·png)도 OCR로 읽어 명단 작성(목록에 OCR 표시), 설명서에 OCR 안내 추가"
+  },
+  "인사추리기": {
+    "version": "1.0.0",
+    "page": "https://ttruepotato.github.io/인사추리기.html",
+    "notes": ""
   }
 }
