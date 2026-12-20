@@ -1,8 +1,8 @@
 {
   "증빙서표지": {
-    "version": "1.0.8",
+    "version": "1.0.9",
     "page": "https://ttruepotato.github.io/증빙서표지.html",
-    "notes": "계약증빙서 간지·앞면·옆면도 PDF·엑셀로 저장"
+    "notes": "화면 디자인을 도트(픽셀) 테마로 변경(표지 인쇄물·PDF·엑셀은 그대로)"
   },
   "수당여비정산": {
     "version": "1.0.0",
