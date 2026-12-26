@@ -69,8 +69,8 @@
     "notes": ""
   },
   "식사취합": {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "page": "https://ttruepotato.github.io/식사취합.html",
-    "notes": ""
+    "notes": "메뉴판을 식당별로 펴고 접기, 창이 열려 있을 때 되돌리기 알림이 가려지던 문제 수정"
   }
 }
